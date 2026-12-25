@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8"/>
     <meta name="description" content="The application is used to monitor and organize a campus loaning system for lending equipments to students"/>
-    <meta name="viewport" content="width=device-width" initial-scale=1.0/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
     <title>Campus Equipment Lending System</title>
   </head>
   <body>
@@ -44,24 +44,28 @@
     </section>
     <section>
       <form>
-        <label>Equipment ID</label>
-        <input type="text">
-        <label>Equipment name</label>
-        <input type="text">
-        <label>category</label>
-        <select>
-          <option>Computer</option>
-          <option>Presentation</option>
-          <option>Photography</option>
-          <option>Stationery</option>
-          <option>Other</option>
+        <label for="equipment-id">Equipment ID</label>
+        <input type="text" id="equipment-id" name="equipment-id" required>
+        <label for="equipment-name">Equipment name</label>
+        <input type="text" id="equipment-name" name="equipment-name" required>
+        <label for="category">category</label>
+        <select id="category" name="category" required>
+          <option value="" disabled selected>Select an option</option>
+          <option value="computer">Computer</option>
+          <option value="presentation">Presentation</option>
+          <option value="photography">Photography</option>
+          <option value="stationery">Stationery</option>
+          <option value="other">Other</option>
         </select>
-        <label>Availability</label>
-        <select>
+        <label for="availability">Availability</label>
+        <select id="availability" name="availability" required>
+          <option value="" disabled selected>Select Availability</option>
           <option>Available</option>
-          <option>Not available</option>
+          <option>unavailable</option>
         </select>
-        <button>Register Equipment</button>
+        <label for="description">Equipment description</label>
+        <textarea id="description" name="description"></textarea>
+        <button type="submit">Register Equipment</button>
       </form>
     </section>
     <section>
